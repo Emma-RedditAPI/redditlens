@@ -1,0 +1,64 @@
+{
+  "name": "redditlens",
+  "version": "0.1.0",
+  "description": "Find real pain points on Reddit and draft value-first replies. CLI + Claude Code skill. Serper + Reddit .json, zero scraping tricks, MIT.",
+  "type": "module",
+  "bin": {
+    "redditlens": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "reddit",
+    "pain-points",
+    "market-research",
+    "customer-discovery",
+    "product-research",
+    "serper",
+    "claude-code",
+    "claude-skill",
+    "cursor",
+    "ai-agent",
+    "agent",
+    "cli",
+    "typescript",
+    "nodejs",
+    "saas",
+    "startup",
+    "indie-hackers",
+    "founder-tools",
+    "reddit-api",
+    "reddit-scraper"
+  ],
+  "author": "0xMassi",
+  "license": "MIT",
+  "homepage": "https://github.com/0xMassi/redditlens#readme",
+  "bugs": {
+    "url": "https://github.com/0xMassi/redditlens/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0xMassi/redditlens.git"
+  },
+  "dependencies": {
+    "undici": "^6.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
